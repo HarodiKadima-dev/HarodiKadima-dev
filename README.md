@@ -1,155 +1,176 @@
-<!-- HEADER --><div align="center"><img src="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:101318,50:202938,100:101318&text=HARODI%20KADIMA&fontColor=FFFFFF&fontSize=48&fontAlignY=42&desc=SOFTWARE%20DEVELOPER%20%7C%20NETWORKING%20%7C%20CYBERSECURITY&descAlignY=62&descSize=13&animation=fadeIn" width="100%" /><br/><a href="https://github.com/HarodiKadima-dev">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3000&pause=1000&color=8BA4C8&center=true&vCenter=true&width=650&lines=Building+software+solutions.;Engineering+reliable+systems.;Connecting+development+and+security." alt="Animated introduction"/>
+<div align="center"><img src="https://capsule-render.vercel.app/api?type=venom&height=230&color=0:0B1018,50:1D2B3A,100:0B1018&text=HARODI%20KADIMA&fontColor=FFFFFF&fontSize=52&fontAlignY=40&desc=SOFTWARE%20DEVELOPMENT%20%7C%20NETWORKING%20%7C%20CYBERSECURITY&descAlignY=61&descSize=13&animation=fadeIn" width="100%" /><br/><a href="https://github.com/HarodiKadima-dev">
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=3000&pause=1000&color=8BA4C8&center=true&vCenter=true&width=700&lines=I+build+digital+solutions.;I+turn+requirements+into+working+systems.;I+connect+software%2C+infrastructure+and+security." alt="Professional introduction" />
 </a>Luanda, Angola 🇦🇴
 
 "GitHub" (https://github.com/HarodiKadima-dev) · "LinkedIn" (https://www.linkedin.com/in/harodi-kadima-59aba6423) · "Email" (mailto:kadimaharodi@gmail.com)
 
 </div>---
 
-01 — PROFILE
+01 — PERFIL PROFISSIONAL
 
-Sou desenvolvedor de software com mais de 2 anos de experiência prática, focado na construção de soluções digitais para necessidades reais.
+Sou desenvolvedor de software com mais de 2 anos de experiência prática, dedicado à construção de aplicações e soluções digitais orientadas a necessidades reais.
 
-Desenvolvo aplicações web de ponta a ponta: interfaces, lógica de negócio, APIs, bases de dados e publicação.
+Trabalho no desenvolvimento de aplicações web, desde a concepção das interfaces até à implementação da lógica de negócio, APIs, integração com bases de dados e publicação.
 
-Tenho experiência na entrega de plataformas de comércio electrónico, sistemas de gestão e soluções digitais para pequenos negócios.
+Ao longo dos meus projetos, desenvolvi soluções para comércio eletrónico, gestão de informação, apresentação de negócios e serviços digitais.
 
-Complemento o desenvolvimento de software com formação em redes de computadores — CCNA 1 e CCNA 2 concluídos — e estudos de cibersegurança através do Cisco Junior Cybersecurity Analyst Career Path.
+Complemento a minha experiência em desenvolvimento com formação em redes de computadores — CCNA 1 e CCNA 2 concluídos — e estudos de cibersegurança através do Cisco Junior Cybersecurity Analyst Career Path.
 
-«Compreender. Projectar. Desenvolver. Proteger.»
+A minha abordagem: compreender o problema, projetar a solução, desenvolver, validar e melhorar.
 
 ---
 
-02 — TECHNICAL STACK
+02 — COMPETÊNCIAS TÉCNICAS
 
 <div align="center">SOFTWARE DEVELOPMENT
 
-<img src="https://skillicons.dev/icons?i=html,css,js,react,nextjs,nodejs,express" />DATABASES & TOOLS
+<img src="https://skillicons.dev/icons?i=html,css,js,react,nextjs,nodejs,express" /><br/><br/>
 
-<img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite,git,github,linux" />NETWORKING & SECURITY
+DATABASES & DEVELOPMENT TOOLS
 
-<img src="https://img.shields.io/badge/CISCO-CCNA%201%20%7C%20CCNA%202-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white"/>
-<img src="https://img.shields.io/badge/NETWORKING-TCP%2FIP%20%7C%20ROUTING%20%7C%20SWITCHING-263238?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/CYBERSECURITY-IN%20PROGRESS-263238?style=for-the-badge"/></div>---
+<img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite,git,github,linux" /><br/><br/>
 
-03 — ENGINEERING APPROACH
+NETWORKING & CYBERSECURITY
+
+<img src="https://img.shields.io/badge/CISCO-CCNA%201%20%2B%20CCNA%202%20%7C%20COMPLETED-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white" /><img src="https://img.shields.io/badge/NETWORKING-TCP%2FIP%20%7C%20ROUTING%20%7C%20SWITCHING-263238?style=for-the-badge" /><img src="https://img.shields.io/badge/CYBERSECURITY-CISCO%20PATH%20IN%20PROGRESS-263238?style=for-the-badge" /></div>Áreas de competência
+
+- Desenvolvimento frontend e backend.
+- Construção e integração de APIs REST.
+- Modelação e gestão de bases de dados relacionais.
+- Implementação de operações CRUD e lógica de negócio.
+- Controlo de versões com Git e GitHub.
+- Fundamentos de redes, routing e switching.
+- Segurança de endpoints, defesa de redes e controlo de acesso.
+
+---
+
+03 — ABORDAGEM DE ENGENHARIA
 
 <details>
-<summary><b>How I approach engineering problems</b></summary>1. Understand the problem and its real requirements.
-2. Analyse constraints and possible solutions.
-3. Design the architecture and implementation.
-4. Develop, integrate and validate.
-5. Improve reliability, maintainability and security.
+<summary><strong>01 — Análise e planeamento</strong></summary>Compreensão dos requisitos, identificação das necessidades e análise das limitações antes da implementação.
 
 </details><details>
-<summary><b>Backend & Data Engineering</b></summary>- REST API development.
-- Server-side logic with Node.js and Express.
-- Relational database modelling.
-- CRUD operations and data management.
-- Frontend and backend integration.
+<summary><strong>02 — Arquitetura e desenvolvimento</strong></summary>Estruturação da aplicação, organização da lógica de negócio, desenvolvimento de interfaces e implementação dos serviços necessários.
 
 </details><details>
-<summary><b>Networking & Cybersecurity</b></summary>- TCP/IP and OSI fundamentals.
-- IPv4, IPv6 and subnetting.
-- Routing and switching.
-- Network defence and access control.
-- Endpoint security and firewall fundamentals.
+<summary><strong>03 — Dados e integração</strong></summary>Modelação de bases de dados, integração frontend/backend, APIs e gestão consistente da informação.
+
+</details><details>
+<summary><strong>04 — Validação e melhoria</strong></summary>Verificação do funcionamento, identificação de problemas e melhoria contínua da solução.
+
+</details><details>
+<summary><strong>05 — Fiabilidade e segurança</strong></summary>Atenção à manutenção, organização, controlo de acesso e fundamentos de segurança durante o desenvolvimento.
 
 </details>---
 
-04 — SELECTED PROJECTS
+04 — PROJETOS EM DESTAQUE
+
+Projetos desenvolvidos para necessidades concretas, com foco na funcionalidade, experiência de utilização e entrega de soluções.
 
 <table>
 <tr>
 <td width="50%" valign="top">🛍️ Kadima Beauty
 
-E-commerce platform with product catalogue, shopping experience and WhatsApp order integration.
+<a href="https://kadimabeauty.vercel.app">
+<img src="./assets/projects/kadima-beauty.jpg" width="100%" alt="Kadima Beauty" />
+</a>Plataforma de comércio eletrónico para apresentação de produtos, experiência de compra e encaminhamento de encomendas pelo WhatsApp.
 
-Stack: JavaScript · Node.js · Express · PostgreSQL
+Tecnologias: JavaScript · Node.js · Express · PostgreSQL
 
-"Open project" (https://kadimabeauty.vercel.app)
+"VISITAR PROJETO ↗" (https://kadimabeauty.vercel.app)
 
 </td>
 <td width="50%" valign="top">🍔 Sô Sabores
 
-Digital presence for a food business, designed to make its information and offerings accessible to customers.
+<a href="https://sosabores.netlify.app/">
+<img src="./assets/projects/so-sabores.jpg" width="100%" alt="Sô Sabores" />
+</a>Presença digital para um negócio alimentar, com apresentação de produtos e informação acessível aos clientes.
 
-Focus: Responsive web development
+Foco: Desenvolvimento web · Design responsivo
 
-"Open project" (https://sosabores.netlify.app/)
+"VISITAR PROJETO ↗" (https://sosabores.netlify.app/)
 
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">🌱 Omuenho
-
-Web presentation project connected to the agricultural sector.
-
-Focus: Interface and digital presentation
-
-"Open project" (https://omuenho.netlify.app/)
-
-</td>
 <td width="50%" valign="top">⚙️ Kadima Services
 
-Digital commerce experience and service presentation.
+<a href="https://kadima-services.netlify.app/">
+<img src="./assets/projects/kadima-services.jpg" width="100%" alt="Kadima Services" />
+</a>Experiência digital de apresentação de serviços e produtos, com foco na organização da informação e experiência do utilizador.
 
-Focus: Web interface and user experience
+Foco: Frontend · Interface · UX
 
-"Open project" (https://kadima-services.netlify.app/)
+"VISITAR PROJETO ↗" (https://kadima-services.netlify.app/)
+
+</td>
+<td width="50%" valign="top">🌱 Omuenho
+
+<a href="https://omuenho.netlify.app/">
+<img src="./assets/projects/omuenho.jpg" width="100%" alt="Omuenho" />
+</a>Projeto de apresentação digital ligado ao setor agrícola, desenvolvido para comunicar informação de forma clara e acessível.
+
+Foco: Desenvolvimento web · Apresentação digital
+
+"VISITAR PROJETO ↗" (https://omuenho.netlify.app/)
 
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">📱 Menu Africel
+<td width="50%" valign="top">📱 Menu Africell
 
-Digital interface for product presentation and consultation.
+<a href="https://menu-africel.netlify.app/">
+<img src="./assets/projects/menu-africell.jpg" width="100%" alt="Menu Africell" />
+</a>Interface web para apresentação e consulta de opções e serviços associados ao menu digital.
 
-Focus: Frontend development
+Foco: Frontend · Interface · Experiência de utilização
 
-"Open project" (https://menu-africel.netlify.app/)
+"VISITAR PROJETO ↗" (https://menu-africel.netlify.app/)
 
 </td>
-<td width="50%" valign="top">🏫 School Management System
+<td width="50%" valign="top">🏫 Sistema de Gestão Escolar
 
-Management application for students, registrations and grades, developed to address the operational needs of an educational institution.
+Aplicação de gestão desenvolvida para uma instituição de ensino, com funcionalidades relacionadas com alunos, matrículas e notas.
 
-Focus: CRUD · Database · Management system
+Foco: Gestão de informação · CRUD · Bases de dados
+
+Objetivo: apoiar a organização de processos académicos.
 
 </td>
 </tr>
 </table>---
 
-05 — PROFESSIONAL EXPERIENCE
+05 — EXPERIÊNCIA PROFISSIONAL
 
-Software Developer | Freelancer
+Desenvolvedor de Software | Freelancer
 
-- Development of web applications based on real business requirements.
-- Implementation of responsive interfaces and user-focused experiences.
-- Backend development and REST API integration.
-- Relational database design and management.
-- Deployment, maintenance and continuous improvement.
-- Version control and project management using Git and GitHub.
+- Desenvolvimento de aplicações web com base em requisitos reais.
+- Implementação de interfaces responsivas e funcionais.
+- Desenvolvimento de backend e integração de APIs REST.
+- Estruturação e gestão de bases de dados relacionais.
+- Publicação, manutenção e evolução de aplicações.
+- Gestão de código e projetos com Git e GitHub.
 
-IT Support & Networking | Internship
+Suporte Informático e Redes | Estágio
 
-Complexo Escolar Betânia · May – June 2026
+Complexo Escolar Betânia · Maio – Junho de 2026
 
-- Technical troubleshooting and user support.
-- Hardware and software installation and configuration.
-- Connectivity diagnostics and local network support.
-- Basic maintenance and infrastructure organisation.
+- Diagnóstico e resolução de problemas técnicos.
+- Instalação e configuração de hardware e software.
+- Suporte técnico aos utilizadores.
+- Diagnóstico de conectividade e apoio à rede local.
+- Manutenção básica de equipamentos e infraestrutura.
 
 ---
 
-06 — EDUCATION & TRAINING
+06 — FORMAÇÃO E DESENVOLVIMENTO
 
-Programme| Status
-CCNA 1 — Introduction to Networks| Completed
-CCNA 2 — Switching, Routing, and Wireless Essentials| Completed
-Cisco Junior Cybersecurity Analyst| In progress
+Formação| Estado
+Cisco CCNA 1 — Introduction to Networks| Concluído
+Cisco CCNA 2 — Switching, Routing and Wireless Essentials| Concluído
+Cisco Junior Cybersecurity Analyst Career Path| Em andamento
 
-CCNA 1 and 2 refer to completed training programmes, not the official CCNA certification examination.
+CCNA 1 e CCNA 2 correspondem a formações concluídas, não à certificação profissional CCNA obtida através do exame oficial.
 
 ---
 
@@ -157,27 +178,32 @@ CCNA 1 and 2 refer to completed training programmes, not the official CCNA certi
 
 <div align="center"><img height="165" src="https://github-readme-stats.vercel.app/api?username=HarodiKadima-dev&show_icons=true&theme=transparent&hide_border=true&title_color=8BA4C8&icon_color=8BA4C8&text_color=9CA3AF" /><img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=HarodiKadima-dev&layout=compact&theme=transparent&hide_border=true&title_color=8BA4C8&text_color=9CA3AF" /><img width="95%" src="https://github-readme-streak-stats.herokuapp.com/?user=HarodiKadima-dev&theme=transparent&hide_border=true&ring=8BA4C8&fire=8BA4C8&currStreakLabel=8BA4C8" /></div>---
 
-08 — PROFESSIONAL DIRECTION
+08 — DIREÇÃO DE ENGENHARIA
 
-My professional direction is focused on the intersection of:
+A minha evolução profissional está orientada para a convergência de três áreas:
 
-- Software Engineering — building functional and maintainable applications.
-- Networking — understanding and engineering connected infrastructure.
-- Cybersecurity — identifying vulnerabilities and strengthening systems.
-- DevSecOps — integrating security into the software development and delivery lifecycle.
+- Software Engineering: desenvolver aplicações funcionais, estruturadas e sustentáveis.
+- Networking & Infrastructure: compreender, implementar e manter infraestruturas conectadas.
+- Cybersecurity: identificar riscos, compreender vulnerabilidades e reforçar a proteção dos sistemas.
 
-My objective is to engineer solutions that are functional, reliable, scalable and secure.
+O objetivo a longo prazo é aprofundar estas competências através de DevSecOps, integrando segurança ao longo do ciclo de desenvolvimento e entrega de software.
+
+Não se trata apenas de construir aplicações que funcionam, mas de compreender os sistemas, antecipar problemas e desenvolver soluções fiáveis.
 
 ---
 
 <div align="center">LET'S BUILD SOMETHING THAT MATTERS.
 
 <a href="mailto:kadimaharodi@gmail.com">
-  <img src="https://img.shields.io/badge/CONTACT%20ME-EMAIL-8BA4C8?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a><a href="https://github.com/HarodiKadima-dev">
-  <img src="https://img.shields.io/badge/EXPLORE%20MY%20WORK-GITHUB-202733?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/CONTACT%20ME-EMAIL-8BA4C8?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
+<a href="https://github.com/HarodiKadima-dev">
+<img src="https://img.shields.io/badge/EXPLORE%20MY%20WORK-GITHUB-202733?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+<a href="https://www.linkedin.com/in/harodi-kadima-59aba6423">
+<img src="https://img.shields.io/badge/CONNECT-LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a><br/><br/>
 
 <sub>Building solutions. Solving problems. Engineering what comes next.</sub>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:101318,100:202938&height=4&section=footer" width="100%"/></div>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0B1018,100:1D2B3A&height=5&section=footer" width="100%" /></div>
