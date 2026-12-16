@@ -1,97 +1,141 @@
-# 👋🏾 Olá, sou Pedro José Miguel | Harodi Kadima
+👋🏾 Pedro José Miguel | Harodi Kadima
 
-🚀 **Desenvolvedor Full Stack • TI • Redes & Segurança**
+Software Developer · Full Stack Development · Networking · Cybersecurity
+
 🇦🇴 Luanda, Angola
 
 ---
 
-## 👤 Sobre Mim
+👨🏾‍💻 Sobre Mim
 
-Desenvolvedor web com 2 anos de experiência prática, transformo necessidades reais em soluções digitais que funcionam. Construo aplicações completas — do interface ao servidor, da base de dados à publicação final. Atuo como freelancer, entregando projetos que resolvem problemas e geram valor.
+Sou desenvolvedor de software com mais de 2 anos de experiência prática, dedicado à construção de soluções digitais que respondem a necessidades reais.
 
-Estou em expansão: **a aprofundar Next.js e React.js** para construir interfaces ainda mais dinâmicas e robustas. Paralelamente, estudo Redes de Computadores com preparação para **CCNA**, unindo código a infraestrutura e caminhando para cibersegurança. O meu percurso é claro: criar, conectar e proteger.
+Desenvolvo aplicações web de ponta a ponta, trabalhando desde a concepção das interfaces até à implementação da lógica de negócio, integração de APIs, bases de dados e publicação das aplicações.
 
-> *"Não escrevo apenas código. Construo confiança, solidez e resultados."*
+Ao longo do meu percurso, desenvolvi soluções para diferentes contextos, incluindo plataformas de comércio electrónico, sistemas de gestão e experiências digitais para pequenos negócios.
+
+A minha atuação não se limita ao desenvolvimento de interfaces. Tenho também formação em redes de computadores, com CCNA 1 e CCNA 2 concluídos, e continuo a aprofundar conhecimentos em cibersegurança através do percurso Cisco Junior Cybersecurity Analyst.
+
+A minha abordagem é simples: compreender o problema, construir uma solução funcional e garantir que ela possa evoluir com qualidade, estabilidade e segurança.
 
 ---
 
-## 🛠️ Tecnologias
+🛠️ Tecnologias e Competências
 
-### 💻 Desenvolvimento
+Desenvolvimento de Software
+
 <p>
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5"/>
   <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3"/>
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"/>
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React.js — Em aprendizagem"/>
-  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js — Em aprendizagem"/>
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React"/>
+  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js"/>
   <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js"/>
   <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white" alt="Express.js"/>
+</p>Bases de Dados e Ferramentas
+
+<p>
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
   <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL"/>
-  <img src="https://img.shields.io/badge/REST_APIs-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="APIs REST"/>
+  <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite"/>
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-</p>
+  <img src="https://img.shields.io/badge/REST_APIs-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="REST APIs"/>
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux"/>
+</p>Redes e Infraestrutura
 
-### 🌐 Redes & Infraestrutura
 <p>
-  <img src="https://img.shields.io/badge/Redes-00599C?style=for-the-badge&logo=cisco&logoColor=white" alt="Redes de Computadores"/>
-  <img src="https://img.shields.io/badge/TCP%2FIP-0078D7?style=for-the-badge&logo=internet-explorer&logoColor=white" alt="TCP/IP & Modelo OSI"/>
-  <img src="https://img.shields.io/badge/CCNA-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white" alt="CCNA — Em formação"/>
-</p>
+  <img src="https://img.shields.io/badge/Cisco_CCNA_1-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white" alt="Cisco CCNA 1"/>
+  <img src="https://img.shields.io/badge/Cisco_CCNA_2-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white" alt="Cisco CCNA 2"/>
+  <img src="https://img.shields.io/badge/TCP%2FIP-0078D7?style=for-the-badge&logoColor=white" alt="TCP/IP"/>
+  <img src="https://img.shields.io/badge/Network_Security-263238?style=for-the-badge&logo=cisco&logoColor=white" alt="Network Security"/>
+</p>Cibersegurança
+
+- Fundamentos de cibersegurança e análise de ameaças.
+- Segurança de endpoints e defesa de redes.
+- Controlo de acesso, ACLs e fundamentos de firewalls.
+- Conceitos de proteção de infraestruturas e sistemas.
+
+Formação em desenvolvimento — Cisco Junior Cybersecurity Analyst.
 
 ---
 
-## 📂 Projetos em Destaque
+🚀 Projetos em Destaque
 
-| Projeto | Descrição |
-|---|---|
-| 📚 **Sistema de Cadastro Escolar** | Registo e gestão de dados com MySQL e operações CRUD — solução funcional entregue |
-| 🛍️ **Kadima Beauty** | Plataforma de vendas online completa — catálogo, carrinho e fluxo de encomenda |
-| 🍔 **Landing Page — Hamburgueria** | Presença digital para pequeno negócio, com design responsivo e foco em conversão |
-| 📱 **Catálogo de Produtos** | Vitrine digital estruturada, pronta para receber encomendas |
-| 🌱 **Landing Page — Agricultura** | Otimização e modernização de projeto para melhor experiência |
-| ✅ **To-Do List** | Gestão de tarefas com armazenamento e interface intuitiva |
+Projeto| Solução desenvolvida
+Kadima Beauty| Plataforma de comércio electrónico com catálogo de produtos, gestão de encomendas e integração com WhatsApp.
+Sistema de Gestão Escolar| Aplicação para gestão de alunos, matrículas e notas, desenvolvida para responder às necessidades de uma instituição de ensino.
+Sô Sabores| Presença digital para um negócio de restauração, facilitando o acesso dos clientes à informação do estabelecimento.
+Omuenho| Plataforma web de apresentação de um projecto ligado ao sector agrícola.
+Kadima Services| Experiência digital de comércio electrónico e apresentação de serviços.
+Menu Africel| Interface digital para apresentação e consulta de produtos.
 
----
-
-## 💼 Experiência Prática
-
-**Desenvolvedor Full Stack — Freelancer**
-- Entrega de soluções web sob medida: desde o levantamento de necessidades até à publicação
-- Construção de interfaces responsivas que funcionam bem em qualquer dispositivo
-- Desenvolvimento de APIs e lógica de servidor com Node.js e Express
-- Estruturação e gestão de bases de dados MySQL
-- Controlo de versões com Git e GitHub
-- Acompanhamento pós-entrega: estabilidade, ajustes e evolução contínua
-- **Caminho de evolução:** a integrar React.js e Next.js para interfaces mais avançadas e performantes
-
-**Suporte Técnico & Redes — Estágio Escolar**
-- 🖧 Configuração de rede privada: endereçamento IPv4, DHCP, diagnóstico de conectividade
-- Resolução de falhas e assistência a utilizadores
-- Documentação de procedimentos e manutenção de infraestrutura
+Os projectos representam diferentes desafios de desenvolvimento, desde interfaces responsivas até funcionalidades de backend, gestão de dados e experiência do utilizador.
 
 ---
 
-## 📊 Estatísticas
+💼 Experiência Profissional
+
+Desenvolvedor de Software — Freelancer
+
+Desenvolvimento de aplicações e soluções web
+
+- Análise de necessidades e transformação de requisitos em funcionalidades.
+- Desenvolvimento de interfaces responsivas e experiências centradas no utilizador.
+- Implementação de APIs REST e lógica de negócio com Node.js e Express.
+- Modelação, integração e gestão de bases de dados relacionais.
+- Desenvolvimento de operações CRUD e funcionalidades de gestão.
+- Integração entre frontend, backend e serviços externos.
+- Publicação, manutenção e melhoria contínua das aplicações.
+- Gestão de código e versões com Git e GitHub.
+
+Suporte Técnico e Redes — Estágio
+
+Complexo Escolar Betânia | Maio – Junho de 2026
+
+- Diagnóstico e resolução de problemas de hardware, software e conectividade.
+- Instalação e configuração de sistemas e aplicações.
+- Assistência técnica a utilizadores.
+- Apoio à configuração e organização da rede local.
+- Manutenção básica e acompanhamento de equipamentos informáticos.
+
+---
+
+🌐 Formação em Redes e Cibersegurança
+
+Cisco Networking Academy
+
+- CCNA 1 — Introduction to Networks: concluído.
+- CCNA 2 — Switching, Routing, and Wireless Essentials: concluído.
+- Junior Cybersecurity Analyst Career Path: em desenvolvimento.
+
+A formação em redes complementa a minha experiência em desenvolvimento de software e permite-me compreender melhor a comunicação, a infraestrutura e os mecanismos de segurança que sustentam as aplicações.
+
+---
+
+📊 GitHub Statistics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=HarodiKadima-dev&show_icons=true&theme=tokyonight&hide_border=true" alt="Estatísticas GitHub" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=HarodiKadima-dev&layout=compact&theme=tokyonight&hide_border=true" alt="Linguagens mais usadas" />
-</p>
+  <img src="https://github-readme-stats.vercel.app/api?username=HarodiKadima-dev&show_icons=true&theme=tokyonight&hide_border=true" alt="Estatísticas GitHub"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=HarodiKadima-dev&layout=compact&theme=tokyonight&hide_border=true" alt="Linguagens mais utilizadas"/>
+</p>---
+
+🎯 Direcção Profissional
+
+O meu percurso profissional está orientado para a convergência entre:
+
+- Software Engineering: desenvolvimento de aplicações e sistemas robustos.
+- Networking: compreensão e implementação de infraestruturas de comunicação.
+- Cybersecurity: identificação de vulnerabilidades e protecção de sistemas.
+- DevSecOps: integração de práticas de segurança ao longo do ciclo de desenvolvimento e operação de software.
+
+O objectivo é construir soluções que não sejam apenas funcionais, mas também confiáveis, escaláveis e seguras.
+
+Acredito que tecnologia de qualidade não se mede apenas pelo que uma aplicação consegue fazer, mas também pela forma como resolve problemas, suporta os seus utilizadores e resiste aos desafios do mundo real.
 
 ---
 
-## 🎯 O Meu Caminho
-
-💻 Desenvolvimento → ⚛️ React / Next.js → ⚙️ Backend → 🌐 Redes → 🔒 Cibersegurança
-
-
-
-Procuro integrar uma equipa onde possa contribuir de verdade. A minha meta é clara: dominar cada camada da tecnologia — da aplicação à infraestrutura — e construir uma carreira sólida que una desenvolvimento, conectividade e proteção de sistemas. Estou a aprender, a praticar e a crescer todos os dias.
-
----
-
-## 📬 Onde me encontrar
+📬 Contactos
 
 <p>
   <a href="https://www.linkedin.com/in/harodi-kadima-59aba6423" target="_blank">
@@ -106,14 +150,10 @@ Procuro integrar uma equipa onde possa contribuir de verdade. A minha meta é cl
   <a href="https://github.com/HarodiKadima-dev" target="_blank">
     <img src="https://img.shields.io/badge/GitHub-Perfil-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
   </a>
-</p>
+</p>📍 Luanda, Angola
 
 ---
 
-<div align="center">
-
-⭐ **"Crescer todos os dias. Entregar sempre mais do que se espera."**
-
-Se gostares do meu trabalho, deixa uma estrela ⭐ nos repositórios — motiva a continuar!
+<div align="center">Construir soluções. Resolver problemas. Evoluir sistemas.
 
 </div>
